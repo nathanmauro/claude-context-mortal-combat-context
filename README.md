@@ -16,15 +16,17 @@ Opus 4.6 // DANGER    █░░░░░░░░░░░░░░░░░░�
 | Remaining | Label      | Color  |
 |-----------|------------|--------|
 | > 50%     | **FIGHT!** | Green  |
-| 25–50%    | **WOUNDED**| Yellow |
-| 10–25%    | **CRITICAL**| Red   |
-| < 10%     | **DANGER** | Red    |
+| 26–50%    | **WOUNDED**| Yellow |
+| 11–25%    | **CRITICAL**| Red   |
+| ≤ 10%     | **DANGER** | Red    |
 
 ## Install
 
-1. Copy the script:
+1. Clone the repo and copy the script. This replaces any `~/.claude/statusline.sh` you already have:
 
 ```bash
+git clone https://github.com/nathanmauro/claude-context-mortal-combat-context.git
+cd claude-context-mortal-combat-context
 cp statusline.sh ~/.claude/statusline.sh
 chmod +x ~/.claude/statusline.sh
 ```
